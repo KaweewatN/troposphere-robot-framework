@@ -21,6 +21,7 @@ pip install -r requirements.txt
 Edit `robot_test.py` and set your Gmail email and password in the configuration section:
 
 ```python
+WEBSITE_URL= "your-website-url"
 GMAIL_EMAIL = "your-email@gmail.com"
 GMAIL_PASSWORD = "your-password"
 ```
