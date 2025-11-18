@@ -1,0 +1,5 @@
+selenium
+webdriver-manager
+
+# For Robot Framework (if using SeleniumLibrary):
+robotframework-seleniumlibrary

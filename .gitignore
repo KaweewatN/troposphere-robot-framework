@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+.wheels/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# Robot Framework outputs and artifacts
+output.xml
+log.html
+report.html
+*.png
+*.log
+
+# ChromeDriver and browser artifacts
+chromedriver
+chromedriver_mac_arm64/chromedriver
+chromedriver_mac_arm64/*.zip
+user-data-dir/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets / env
+.env
+.env.* 
+secrets.py
+secrets.yml
+
+# Misc
+*.egg
+*.whl
+*.dist-info/
+node_modules/
+.mypy_cache/
